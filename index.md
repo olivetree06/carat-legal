@@ -34,4 +34,4 @@ Carat isn't directed at children under 13, and we don't knowingly collect their 
 If this policy changes, we'll update this page and the date at the top.
 
 ## Contact
-olivertreen06+carat@gmail.com
+o21289682@gmail.com
